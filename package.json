@@ -1,0 +1,63 @@
+{
+    "name": "select2-bootstrap-themes",
+    "version": "1.0.0",
+    "description": "Bootstrap themes for Select2, one per major Bootstrap version",
+    "author": "Mohd Hafizuddin M Marzuki <hafizuddin_83@yahoo.com>",
+    "license": "MIT",
+    "keywords": [
+        "select2",
+        "bootstrap",
+        "bootstrap4",
+        "bootstrap5",
+        "theme",
+        "css"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/apih/select2-bootstrap-themes"
+    },
+    "files": [
+        "dist",
+        "src"
+    ],
+    "style": "dist/bootstrap5.css",
+    "exports": {
+        "./bootstrap4.css": "./dist/bootstrap4.css",
+        "./bootstrap4.min.css": "./dist/bootstrap4.min.css",
+        "./bootstrap5.css": "./dist/bootstrap5.css",
+        "./bootstrap5.min.css": "./dist/bootstrap5.min.css",
+        "./src/*": "./src/*",
+        "./package.json": "./package.json"
+    },
+    "sideEffects": [
+        "*.css"
+    ],
+    "browserslist": [
+        "chrome >= 90",
+        "edge >= 90",
+        "firefox >= 88",
+        "safari >= 14"
+    ],
+    "peerDependencies": {
+        "select2": "^4.0.13"
+    },
+    "peerDependenciesMeta": {
+        "select2": {
+            "optional": true
+        }
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "build": "rspack build",
+        "watch": "rspack build --watch",
+        "format": "prettier --write src",
+        "prepublishOnly": "npm run build"
+    },
+    "devDependencies": {
+        "@rspack/cli": "^2.2.2",
+        "@rspack/core": "^2.2.2",
+        "prettier": "^3.8.3"
+    }
+}
